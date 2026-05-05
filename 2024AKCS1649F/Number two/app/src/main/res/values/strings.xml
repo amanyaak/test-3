@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Heath App</string>
+    <string name="health_tracker">Health Tracker</string>
+    <string name="track_steps">Track Steps</string>
+    <string name="track_heart_rate">Track Heart Rate</string>
+    <string name="track_sleep">Track Sleep</string>
+    <string name="track_water">Track Water Intake</string>
+    <string name="settings">Settings</string>
+</resources>
